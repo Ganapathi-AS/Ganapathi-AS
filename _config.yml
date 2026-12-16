@@ -24,27 +24,27 @@ repository               : "Ganapathi-AS/ganapathi-as.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : ""
-  pronouns         : # example: "she/her"  
+  name             : "Dr Ganapathi Ammasai Sengodan"
+  pronouns         :
   bio              : "Lecturer in Aircraft Structural Design"
   location         : "Cranfield, Bedfordshire, UK"
   employer         : "Cranfield University"
-  uri              : # URL
-  email            : "g.ammasaisengodan@cranfield.ac.uk" 
+  uri              : "https://www.cranfield.ac.uk/people/dr-ganapathi-as-e3577"
+  email            : "g.ammasaisengodan@cranfield.ac.uk"
 
   # Academic websites
-  academia         : "https://www.cranfield.ac.uk/people/dr-ganapathi-as-e3577" # URL
-  arxiv            :  # URL - Update with the correct link to your profile
-  googlescholar    : ""https://scholar.google.com/citations?user=8cymWSQAAAAJ&hl=en""
-  inspire-hep      : # URL
-  impactstory      : # URL
-  orcid            : "https://orcid.org/my-orcid?orcid=0000-0002-3256-0534"
-  semantic         : # URL
-  ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  researchgate     : "https://www.researchgate.net/profile/Ganapathi-A-S?ev=hdr_xprf" # URL
-  scopus           : # URL
-  zotero           : # URL
+  academia         :
+  arxiv            :
+  googlescholar    : "https://scholar.google.com/citations?user=8cymWSQAAAAJ&hl=en"
+  inspire-hep      :
+  impactstory      :
+  orcid            : "https://orcid.org/0000-0002-3256-0534"
+  semantic         :
+  ssrn             :
+  pubmed           :
+  researchgate     : "https://www.researchgate.net/profile/Ganapathi-A-S"
+  scopus           :
+  zotero           :
 
 
   # Repositories and software development
